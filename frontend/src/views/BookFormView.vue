@@ -59,7 +59,7 @@ function handleCancel() {
 
       <BookForm
         v-else
-        :book="isEditMode ? booksStore.currentBook : undefined"
+        :book="isEditMode ? booksStore.currentBook ?? undefined : undefined"
         @submit="handleSubmit"
         @cancel="handleCancel"
       />

@@ -83,7 +83,7 @@ function clearFilters() {
           <div class="book-info">
             <h3 class="book-title">{{ (book as any).title }}</h3>
             <p class="book-author">{{ (book as any).author }}</p>
-            <p class="book-category">{{ BookCategoryLabels[(book as any).category] }}</p>
+            <p class="book-category">{{ BookCategoryLabels[(book as any).category as BookCategory] }}</p>
             <p class="book-year">{{ (book as any).publicationYear }}</p>
             <p class="book-price">{{ (book as any).price.toFixed(2) }} €</p>
             <p v-if="(book as any).description" class="book-description">
