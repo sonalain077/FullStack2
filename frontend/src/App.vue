@@ -25,6 +25,7 @@ function handleLogout() {
             <RouterLink to="/">Accueil</RouterLink>
             <RouterLink to="/books">Livres</RouterLink>
             <RouterLink v-if="authStore.isAdmin" to="/admin">Administration</RouterLink>
+            <a href="/cv.pdf" target="_blank" class="btn-cv">📄 Mon CV</a>
           </nav>
 
           <div class="auth-section">
@@ -191,5 +192,23 @@ body {
   border-top: 1px solid #e0e0e0;
   text-align: center;
   color: #666;
+}
+
+.btn-cv {
+  background-color: #42b983;
+  color: white !important; /* Important pour écraser la couleur grise par défaut */
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn-cv:hover {
+  background-color: #359268;
+  color: white;
 }
 </style>
